@@ -26,6 +26,7 @@
 - yaml: |
     %YAML 1.1 1.2
     ---
+  fail: true
 
 - yaml: |
     %YAML 1.12345
